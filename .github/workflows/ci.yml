@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Dependencias del sistema
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg libcairo2
+      - name: Dependencias de Python
+        run: pip install -r requirements.txt
+      - name: Lint
+        run: |
+          ruff check --line-length 100 --select E,F,I,UP,B .
+          ruff format --line-length 100 --check .
+      - name: Tests
+        run: python -m pytest -q

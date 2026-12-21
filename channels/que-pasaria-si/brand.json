@@ -1,0 +1,20 @@
+{
+  "channel_id": "que-pasaria-si",
+  "display_name": "¿Qué pasaría si...?",
+  "badge": "¿Y SI...?",
+  "show_counter": false,
+  "background": "grid",
+  "subtitle_words": 4,
+  "palette": {
+    "bg_top": "#fbf8ef",
+    "bg_bottom": "#eef1f4",
+    "bg_detail": "#b9c6d8",
+    "primary": "#e4572e",
+    "secondary": "#2f6690",
+    "accent": "#ffd23f",
+    "text": "#ffffff",
+    "outline": "#14213d"
+  },
+  "pace": { "min_seconds": 40, "max_seconds": 55, "words_per_second": 2.5, "segment_padding": 0.35 },
+  "illustration_style": "estilo editorial de divulgación científica, diagramas amables y claros"
+}

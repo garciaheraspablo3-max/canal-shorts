@@ -1,0 +1,20 @@
+{
+  "channel_id": "gta6-curiosidades",
+  "display_name": "GTA 6 Curiosidades",
+  "badge": "¿SABÍAS QUE...?",
+  "show_counter": true,
+  "background": "coast",
+  "subtitle_words": 3,
+  "palette": {
+    "bg_top": "#8fd8e8",
+    "bg_bottom": "#ffc3d8",
+    "bg_detail": "#ffe29a",
+    "primary": "#ff4f9a",
+    "secondary": "#2ec4b6",
+    "accent": "#ffe45e",
+    "text": "#ffffff",
+    "outline": "#2b1650"
+  },
+  "pace": { "min_seconds": 30, "max_seconds": 40, "words_per_second": 2.8, "segment_padding": 0.25 },
+  "illustration_style": "estética costera pastel de atardecer, palmeras, neón suave, arte original"
+}

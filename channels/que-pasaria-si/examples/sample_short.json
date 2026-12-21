@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "channel_id": "que-pasaria-si",
+  "slug": "tierra-deja-de-girar",
+  "title": "¿Qué pasaría si la Tierra dejara de girar de golpe?",
+  "hook": "¿Y si la Tierra dejara de girar?",
+  "hashtags": [
+    "#QuePasariaSi",
+    "#Ciencia",
+    "#Shorts"
+  ],
+  "sources": [
+    {
+      "claim": "Velocidad de rotación en el ecuador de unos 1.670 km/h",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation"
+    },
+    {
+      "claim": "Si la Tierra dejara de girar, los océanos migrarían hacia los polos dejando tierra en el ecuador, y un día duraría un año",
+      "url": "https://www.esri.com/news/arcuser/0610/nospin.html"
+    },
+    {
+      "claim": "El aire y los objetos sueltos seguirían moviéndose por inercia, a unos 1.670 km/h respecto al suelo en el ecuador",
+      "url": "https://www.space.com/what-if-earth-stopped-spinning"
+    }
+  ],
+  "segments": [
+    {
+      "id": "gancho",
+      "kind": "hook",
+      "narration": "Imagina que la Tierra se frena en seco. Lo que viene no es nada tranquilo.",
+      "illustration": "art/freno.svg",
+      "illustration_prompt": "planeta con botón de pausa",
+      "icons": [
+        "art/pregunta.svg"
+      ]
+    },
+    {
+      "id": "velocidad",
+      "kind": "point",
+      "narration": "En el ecuador, el suelo se mueve a unos mil seiscientos setenta kilómetros por hora.",
+      "heading": "Vas muy rápido",
+      "illustration": "art/velocidad.svg",
+      "illustration_prompt": "planeta girando con líneas de velocidad",
+      "icons": [
+        "art/rayo.svg"
+      ]
+    },
+    {
+      "id": "inercia",
+      "kind": "point",
+      "narration": "Si el planeta se detiene, tú no. Por inercia, todo lo suelto saldría disparado hacia el este.",
+      "heading": "La inercia",
+      "illustration": "art/inercia.svg",
+      "illustration_prompt": "un coche saliendo disparado por la inercia",
+      "icons": [
+        "art/rayo.svg"
+      ]
+    },
+    {
+      "id": "vientos",
+      "kind": "point",
+      "narration": "El aire también seguiría en movimiento, con vientos capaces de arrasar ciudades enteras.",
+      "heading": "Supervientos",
+      "illustration": "art/viento.svg",
+      "illustration_prompt": "ráfagas de viento enormes",
+      "icons": []
+    },
+    {
+      "id": "oceanos",
+      "kind": "point",
+      "narration": "Después, los océanos se irían poco a poco hacia los polos, dejando un enorme continente alrededor del ecuador.",
+      "heading": "Los océanos migran",
+      "illustration": "art/oceano.svg",
+      "illustration_prompt": "planeta con océanos solo en los polos",
+      "icons": []
+    },
+    {
+      "id": "dias",
+      "kind": "point",
+      "narration": "Y si queda totalmente quieta, tendrías unos seis meses de luz y seis de oscuridad.",
+      "heading": "Un día de un año",
+      "illustration": "art/dia-noche.svg",
+      "illustration_prompt": "planeta mitad día y mitad noche",
+      "icons": [
+        "art/reloj.svg"
+      ]
+    },
+    {
+      "id": "cierre",
+      "kind": "outro",
+      "narration": "Por suerte, eso no va a pasar. ¿Qué otro «y si» quieres que respondamos?",
+      "heading": "Tu turno",
+      "illustration": "art/pregunta.svg",
+      "illustration_prompt": "signo de pregunta gigante",
+      "icons": [
+        "art/tierra.svg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "root_folder_name": "ShortsStudio",
+  "root_folder_id_env": "GOOGLE_DRIVE_FOLDER_ID",
+  "root_folder_id": "",
+  "channel_folder_ids": {
+    "gta6-curiosidades": "",
+    "que-pasaria-si": ""
+  },
+  "workspace_dir": "workspace",
+  "subfolders": ["assets", "audio", "renders", "manifests"],
+  "pull": ["assets", "audio"],
+  "push": ["renders", "manifests"],
+  "scopes": ["https://www.googleapis.com/auth/drive"]
+}

@@ -1,0 +1,28 @@
+# Credenciales y secretos
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*service-account*.json
+*.pem
+*.key
+
+# Binarios pesados: viven en Google Drive, no en git
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+workspace/
+renders/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "channel_id": "gta6-curiosidades",
+  "slug": "cinco-zonas-de-leonida",
+  "title": "5 zonas de Leonida que tienes que conocer | GTA 6",
+  "hook": "5 zonas de Leonida en GTA 6",
+  "hashtags": [
+    "#GTA6",
+    "#Leonida",
+    "#ViceCity",
+    "#Shorts"
+  ],
+  "sources": [
+    {
+      "claim": "GTA VI se ambienta en el estado de Leonida, con Vice City, los Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga",
+      "url": "https://www.rockstargames.com/VI"
+    }
+  ],
+  "segments": [
+    {
+      "id": "gancho",
+      "kind": "hook",
+      "narration": "El mapa de GTA 6 es mucho más que Vice City. Mira estas cinco zonas.",
+      "illustration": "art/mapa.svg",
+      "illustration_prompt": "mapa turístico ilustrado con un pin gigante",
+      "icons": [
+        "art/estrella.svg"
+      ]
+    },
+    {
+      "id": "vice-city",
+      "kind": "point",
+      "narration": "Primera: Vice City, la capital del neón, las playas y la fiesta sin descanso.",
+      "heading": "Vice City",
+      "illustration": "art/ciudad.svg",
+      "illustration_prompt": "ciudad costera de neón al atardecer",
+      "icons": [
+        "art/sol.svg"
+      ]
+    },
+    {
+      "id": "keys",
+      "kind": "point",
+      "narration": "Segunda: los Leonida Keys, un archipiélago tropical con aguas muy peligrosas.",
+      "heading": "Leonida Keys",
+      "illustration": "art/cayos.svg",
+      "illustration_prompt": "islas tropicales con palmeras",
+      "icons": [
+        "art/sol.svg"
+      ]
+    },
+    {
+      "id": "grassrivers",
+      "kind": "point",
+      "narration": "Tercera: Grassrivers, pantanos enormes y salvajes donde los caimanes mandan.",
+      "heading": "Grassrivers",
+      "illustration": "art/pantano.svg",
+      "illustration_prompt": "caimán caricaturesco en un pantano",
+      "icons": [
+        "art/estrella.svg"
+      ]
+    },
+    {
+      "id": "port-gellhorn",
+      "kind": "point",
+      "narration": "Cuarta: Port Gellhorn, una costa olvidada llena de moteles y negocios turbios.",
+      "heading": "Port Gellhorn",
+      "illustration": "art/puerto.svg",
+      "illustration_prompt": "puerto industrial con contenedores",
+      "icons": []
+    },
+    {
+      "id": "kalaga",
+      "kind": "point",
+      "narration": "Quinta: Mount Kalaga, naturaleza salvaje para cazar, pescar y perderte.",
+      "heading": "Mount Kalaga",
+      "illustration": "art/monte.svg",
+      "illustration_prompt": "montaña boscosa al atardecer",
+      "icons": [
+        "art/sol.svg"
+      ]
+    },
+    {
+      "id": "cierre",
+      "kind": "outro",
+      "narration": "¿Cuál vas a explorar tú primero? Déjalo abajo en los comentarios.",
+      "heading": "¿Cuál eliges?",
+      "illustration": "art/comentario.svg",
+      "illustration_prompt": "globo de conversación",
+      "icons": [
+        "art/estrella.svg"
+      ]
+    }
+  ]
+}
