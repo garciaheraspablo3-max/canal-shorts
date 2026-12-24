@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "channel_id": "gta6-curiosidades",
-  "slug": "cinco-zonas-de-leonida",
-  "title": "5 zonas de Leonida que tienes que conocer | GTA 6",
-  "hook": "5 zonas de Leonida en GTA 6",
+  "slug": "five-leonida-regions",
+  "title": "5 Leonida Regions You Need to Know | GTA 6",
+  "hook": "5 regions of Leonida in GTA 6",
   "hashtags": [
     "#GTA6",
     "#Leonida",
@@ -12,17 +12,17 @@
   ],
   "sources": [
     {
-      "claim": "GTA VI se ambienta en el estado de Leonida, con Vice City, los Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga",
+      "claim": "GTA VI is set in the state of Leonida, including Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga",
       "url": "https://www.rockstargames.com/VI"
     }
   ],
   "segments": [
     {
-      "id": "gancho",
+      "id": "hook",
       "kind": "hook",
-      "narration": "El mapa de GTA 6 es mucho más que Vice City. Mira estas cinco zonas.",
+      "narration": "The GTA 6 map is way more than just Vice City. Check out these five regions.",
       "illustration": "art/mapa.svg",
-      "illustration_prompt": "mapa turístico ilustrado con un pin gigante",
+      "illustration_prompt": "illustrated tourist map with a giant location pin",
       "icons": [
         "art/estrella.svg"
       ]
@@ -30,10 +30,10 @@
     {
       "id": "vice-city",
       "kind": "point",
-      "narration": "Primera: Vice City, la capital del neón, las playas y la fiesta sin descanso.",
+      "narration": "Number one: Vice City, the capital of neon lights, sandy beaches and nonstop parties.",
       "heading": "Vice City",
       "illustration": "art/ciudad.svg",
-      "illustration_prompt": "ciudad costera de neón al atardecer",
+      "illustration_prompt": "neon coastal city at sunset",
       "icons": [
         "art/sol.svg"
       ]
@@ -41,10 +41,10 @@
     {
       "id": "keys",
       "kind": "point",
-      "narration": "Segunda: los Leonida Keys, un archipiélago tropical con aguas muy peligrosas.",
+      "narration": "Number two: the Leonida Keys, a tropical island chain with some very dangerous waters.",
       "heading": "Leonida Keys",
       "illustration": "art/cayos.svg",
-      "illustration_prompt": "islas tropicales con palmeras",
+      "illustration_prompt": "tropical islands with palm trees",
       "icons": [
         "art/sol.svg"
       ]
@@ -52,10 +52,10 @@
     {
       "id": "grassrivers",
       "kind": "point",
-      "narration": "Tercera: Grassrivers, pantanos enormes y salvajes donde los caimanes mandan.",
+      "narration": "Number three: Grassrivers, a huge wild swamp where the alligators are in charge.",
       "heading": "Grassrivers",
       "illustration": "art/pantano.svg",
-      "illustration_prompt": "caimán caricaturesco en un pantano",
+      "illustration_prompt": "cartoon alligator in a swamp",
       "icons": [
         "art/estrella.svg"
       ]
@@ -63,30 +63,30 @@
     {
       "id": "port-gellhorn",
       "kind": "point",
-      "narration": "Cuarta: Port Gellhorn, una costa olvidada llena de moteles y negocios turbios.",
+      "narration": "Number four: Port Gellhorn, a forgotten coast full of cheap motels and shady business.",
       "heading": "Port Gellhorn",
       "illustration": "art/puerto.svg",
-      "illustration_prompt": "puerto industrial con contenedores",
+      "illustration_prompt": "industrial port with shipping containers",
       "icons": []
     },
     {
       "id": "kalaga",
       "kind": "point",
-      "narration": "Quinta: Mount Kalaga, naturaleza salvaje para cazar, pescar y perderte.",
+      "narration": "Number five: Mount Kalaga, deep wilderness where you can hunt, fish and get totally lost.",
       "heading": "Mount Kalaga",
       "illustration": "art/monte.svg",
-      "illustration_prompt": "montaña boscosa al atardecer",
+      "illustration_prompt": "forested mountain at sunset",
       "icons": [
         "art/sol.svg"
       ]
     },
     {
-      "id": "cierre",
+      "id": "outro",
       "kind": "outro",
-      "narration": "¿Cuál vas a explorar tú primero? Déjalo abajo en los comentarios.",
-      "heading": "¿Cuál eliges?",
+      "narration": "So which one are you exploring first? Drop your pick down in the comments.",
+      "heading": "Your pick?",
       "illustration": "art/comentario.svg",
-      "illustration_prompt": "globo de conversación",
+      "illustration_prompt": "speech bubble",
       "icons": [
         "art/estrella.svg"
       ]

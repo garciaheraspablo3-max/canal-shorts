@@ -10,6 +10,8 @@ Monorepo Python que genera YouTube Shorts (1080x1920, 30 fps) para dos canales c
 - Render: igual, sin `--stills`. Salida en `workspace/<id>/renders/`.
 
 ## Reglas
+- El contenido de los canales (guiones, textos en pantalla, prompts) va en inglés estadounidense.
+  La documentación y los mensajes de la CLI van en español. Los ids de canal no cambian.
 - Nunca commitear vídeos, audio, `.env`, `credentials.json` ni `token.json`. Van en Drive.
 - No imprimir ni registrar el contenido de credenciales.
 - Drive: usa `--dry-run` salvo que la persona pida tocar Drive. La sincronización no borra nada.

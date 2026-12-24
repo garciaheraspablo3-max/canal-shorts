@@ -1,7 +1,7 @@
 {
   "channel_id": "gta6-curiosidades",
-  "display_name": "GTA 6 Curiosidades",
-  "badge": "¿SABÍAS QUE...?",
+  "display_name": "GTA 6 Facts",
+  "badge": "DID YOU KNOW...?",
   "show_counter": true,
   "background": "coast",
   "subtitle_words": 3,
@@ -16,5 +16,5 @@
     "outline": "#2b1650"
   },
   "pace": { "min_seconds": 30, "max_seconds": 40, "words_per_second": 2.8, "segment_padding": 0.25 },
-  "illustration_style": "estética costera pastel de atardecer, palmeras, neón suave, arte original"
+  "illustration_style": "pastel coastal sunset aesthetic, palm trees, soft neon, original artwork"
 }

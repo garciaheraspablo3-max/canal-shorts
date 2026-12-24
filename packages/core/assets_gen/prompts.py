@@ -4,19 +4,16 @@ from __future__ import annotations
 
 from ..schema import Brand, Script
 
-NEGATIVE = (
-    "sin texto, sin letras, sin logotipos, sin marcas registradas, sin personajes con "
-    "derechos de autor, sin personas reales, sin fotorrealismo"
-)
+NEGATIVE = "text, letters, logos, trademarks, copyrighted characters, real people, photorealism"
 
 
 def illustration_prompt(subject: str, brand: Brand) -> str:
     palette = brand.palette
     colors = ", ".join([palette.primary, palette.secondary, palette.accent])
     return (
-        f"{subject}. Ilustración plana tipo sticker, {brand.illustration_style}. "
-        f"Formas simples, contornos limpios, colores vibrantes ({colors}), "
-        f"objeto centrado y completo, fondo transparente. Evitar: {NEGATIVE}."
+        f"{subject}. Flat sticker-style illustration, {brand.illustration_style}. "
+        f"Simple shapes, clean outlines, vibrant colors ({colors}), "
+        f"single centered object, fully visible, transparent background. Avoid: {NEGATIVE}."
     )
 
 

@@ -1,97 +1,97 @@
 {
   "schema_version": 1,
   "channel_id": "que-pasaria-si",
-  "slug": "tierra-deja-de-girar",
-  "title": "¿Qué pasaría si la Tierra dejara de girar de golpe?",
-  "hook": "¿Y si la Tierra dejara de girar?",
+  "slug": "earth-stops-spinning",
+  "title": "What If the Earth Suddenly Stopped Spinning?",
+  "hook": "What if the Earth stopped spinning?",
   "hashtags": [
-    "#QuePasariaSi",
-    "#Ciencia",
+    "#WhatIf",
+    "#Science",
     "#Shorts"
   ],
   "sources": [
     {
-      "claim": "Velocidad de rotación en el ecuador de unos 1.670 km/h",
+      "claim": "Rotation speed at the equator of about 1,670 km/h (1,040 mph)",
       "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation"
     },
     {
-      "claim": "Si la Tierra dejara de girar, los océanos migrarían hacia los polos dejando tierra en el ecuador, y un día duraría un año",
+      "claim": "If the Earth stopped rotating, the oceans would migrate to the poles leaving land at the equator, and one day would last a year",
       "url": "https://www.esri.com/news/arcuser/0610/nospin.html"
     },
     {
-      "claim": "El aire y los objetos sueltos seguirían moviéndose por inercia, a unos 1.670 km/h respecto al suelo en el ecuador",
+      "claim": "Air and loose objects would keep moving by inertia, at about 1,040 mph relative to the ground at the equator",
       "url": "https://www.space.com/what-if-earth-stopped-spinning"
     }
   ],
   "segments": [
     {
-      "id": "gancho",
+      "id": "hook",
       "kind": "hook",
-      "narration": "Imagina que la Tierra se frena en seco. Lo que viene no es nada tranquilo.",
+      "narration": "Imagine the Earth slams on the brakes. What happens next is anything but calm.",
       "illustration": "art/freno.svg",
-      "illustration_prompt": "planeta con botón de pausa",
+      "illustration_prompt": "planet with a pause button",
       "icons": [
         "art/pregunta.svg"
       ]
     },
     {
-      "id": "velocidad",
+      "id": "speed",
       "kind": "point",
-      "narration": "En el ecuador, el suelo se mueve a unos mil seiscientos setenta kilómetros por hora.",
-      "heading": "Vas muy rápido",
+      "narration": "At the equator, the ground under your feet is moving at about one thousand miles per hour.",
+      "heading": "You're moving fast",
       "illustration": "art/velocidad.svg",
-      "illustration_prompt": "planeta girando con líneas de velocidad",
+      "illustration_prompt": "spinning planet with speed lines",
       "icons": [
         "art/rayo.svg"
       ]
     },
     {
-      "id": "inercia",
+      "id": "inertia",
       "kind": "point",
-      "narration": "Si el planeta se detiene, tú no. Por inercia, todo lo suelto saldría disparado hacia el este.",
-      "heading": "La inercia",
+      "narration": "If the planet stops, you don't. Thanks to inertia, everything loose would keep flying east.",
+      "heading": "Inertia",
       "illustration": "art/inercia.svg",
-      "illustration_prompt": "un coche saliendo disparado por la inercia",
+      "illustration_prompt": "a car flung forward by inertia",
       "icons": [
         "art/rayo.svg"
       ]
     },
     {
-      "id": "vientos",
+      "id": "winds",
       "kind": "point",
-      "narration": "El aire también seguiría en movimiento, con vientos capaces de arrasar ciudades enteras.",
-      "heading": "Supervientos",
+      "narration": "The air would keep moving too, creating winds strong enough to wipe out entire cities.",
+      "heading": "Super winds",
       "illustration": "art/viento.svg",
-      "illustration_prompt": "ráfagas de viento enormes",
+      "illustration_prompt": "huge gusts of wind",
       "icons": []
     },
     {
-      "id": "oceanos",
+      "id": "oceans",
       "kind": "point",
-      "narration": "Después, los océanos se irían poco a poco hacia los polos, dejando un enorme continente alrededor del ecuador.",
-      "heading": "Los océanos migran",
+      "narration": "Over time, the oceans would drift toward the poles, leaving one giant continent around the equator.",
+      "heading": "Oceans on the move",
       "illustration": "art/oceano.svg",
-      "illustration_prompt": "planeta con océanos solo en los polos",
+      "illustration_prompt": "planet with oceans only at the poles",
       "icons": []
     },
     {
-      "id": "dias",
+      "id": "days",
       "kind": "point",
-      "narration": "Y si queda totalmente quieta, tendrías unos seis meses de luz y seis de oscuridad.",
-      "heading": "Un día de un año",
+      "narration": "And if it stayed completely still, you'd get about six months of daylight and six months of darkness.",
+      "heading": "A year-long day",
       "illustration": "art/dia-noche.svg",
-      "illustration_prompt": "planeta mitad día y mitad noche",
+      "illustration_prompt": "planet split into day and night",
       "icons": [
         "art/reloj.svg"
       ]
     },
     {
-      "id": "cierre",
+      "id": "outro",
       "kind": "outro",
-      "narration": "Por suerte, eso no va a pasar. ¿Qué otro «y si» quieres que respondamos?",
-      "heading": "Tu turno",
+      "narration": "Luckily, this is not going to happen. Which what if should we answer next?",
+      "heading": "Your turn",
       "illustration": "art/pregunta.svg",
-      "illustration_prompt": "signo de pregunta gigante",
+      "illustration_prompt": "giant question mark",
       "icons": [
         "art/tierra.svg"
       ]

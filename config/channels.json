@@ -1,6 +1,6 @@
 {
   "channels": {
-    "gta6-curiosidades": { "name": "GTA 6 Curiosidades", "path": "channels/gta6-curiosidades", "language": "es" },
-    "que-pasaria-si": { "name": "¿Qué pasaría si...?", "path": "channels/que-pasaria-si", "language": "es" }
+    "gta6-curiosidades": { "name": "GTA 6 Facts", "path": "channels/gta6-curiosidades", "language": "en" },
+    "que-pasaria-si": { "name": "What If...?", "path": "channels/que-pasaria-si", "language": "en" }
   }
 }

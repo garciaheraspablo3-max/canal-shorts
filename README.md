@@ -3,10 +3,12 @@
 Producción de YouTube Shorts verticales (1080x1920, 9:16, 30 fps) para dos canales con un
 motor de animación por capas compartido y estética de ilustración plana tipo sticker.
 
+El contenido de ambos canales (guiones, textos en pantalla y prompts) está **en inglés**.
+
 | Canal | Identidad | Ritmo |
 | --- | --- | --- |
-| `gta6-curiosidades` | Costa pastel, badge `¿SABÍAS QUE...?`, contador `1/5` | 30-40 s |
-| `que-pasaria-si` | Editorial con cuadrícula, badge `¿Y SI...?` | 40-55 s |
+| `gta6-curiosidades` | Costa pastel, badge `DID YOU KNOW...?`, contador `1/5` | 30-40 s |
+| `que-pasaria-si` | Editorial con cuadrícula, badge `WHAT IF...?` | 40-55 s |
 
 ## Instalación
 

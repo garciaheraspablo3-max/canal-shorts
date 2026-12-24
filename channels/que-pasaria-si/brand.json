@@ -1,7 +1,7 @@
 {
   "channel_id": "que-pasaria-si",
-  "display_name": "¿Qué pasaría si...?",
-  "badge": "¿Y SI...?",
+  "display_name": "What If...?",
+  "badge": "WHAT IF...?",
   "show_counter": false,
   "background": "grid",
   "subtitle_words": 4,
@@ -16,5 +16,5 @@
     "outline": "#14213d"
   },
   "pace": { "min_seconds": 40, "max_seconds": 55, "words_per_second": 2.5, "segment_padding": 0.35 },
-  "illustration_style": "estilo editorial de divulgación científica, diagramas amables y claros"
+  "illustration_style": "editorial science-explainer style, friendly and clear diagrams"
 }
