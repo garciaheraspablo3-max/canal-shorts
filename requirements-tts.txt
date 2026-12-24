@@ -1,0 +1,4 @@
+# Opcional: locución local y gratuita (`--tts`). Instalar además de requirements.txt.
+kokoro-onnx==0.6.1
+onnxruntime>=1.20
+numpy>=1.26

@@ -129,6 +129,8 @@ class Brand(StrictModel):
     palette: Palette
     pace: Pace
     illustration_style: str
+    tts_voice: str = Field(default="am_michael", pattern=r"^[ab][fm]_[a-z]+$")
+    tts_speed: float = Field(default=1.0, ge=0.7, le=1.4)
 
 
 def load_json(path: Path | str) -> dict:

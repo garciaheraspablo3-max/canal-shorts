@@ -27,7 +27,7 @@
     {
       "id": "hook",
       "kind": "hook",
-      "narration": "Imagine the Earth slams on the brakes. What happens next is anything but calm.",
+      "narration": "Imagine the Earth slams on the brakes. What happens next is anything but calm. Here's why.",
       "illustration": "art/freno.svg",
       "illustration_prompt": "planet with a pause button",
       "icons": [
@@ -88,7 +88,7 @@
     {
       "id": "outro",
       "kind": "outro",
-      "narration": "Luckily, this is not going to happen. Which what if should we answer next?",
+      "narration": "Luckily, this is not going to happen. Which what if should we answer next? Tell us in the comments.",
       "heading": "Your turn",
       "illustration": "art/pregunta.svg",
       "illustration_prompt": "giant question mark",

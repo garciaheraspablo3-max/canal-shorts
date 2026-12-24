@@ -50,6 +50,21 @@ y prompts de ilustración) en `workspace/<canal>/manifests/`.
    `"voiceover"`. Sin locución el vídeo sale en silencio.
 5. Renderiza, revisa el vídeo y súbelo a YouTube.
 
+### Voz gratuita (`--tts`)
+Genera la locución en inglés en tu propio equipo con [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)
+(licencia Apache 2.0, permite uso comercial). Sin cuenta, clave ni créditos.
+
+```bash
+pip install -r requirements-tts.txt
+python pipelines/build_short.py --channel que-pasaria-si \
+  --script channels/que-pasaria-si/examples/sample_short.json --tts --dry-run
+```
+
+La primera vez descarga unos 110 MB (modelo y voz) a `~/.cache/shorts-studio/`. La voz y la
+velocidad de cada canal están en `brand.json` (`tts_voice`, `tts_speed`): por ejemplo
+`am_michael`, `am_puck`, `af_heart` o `af_bella`. Los subtítulos se sincronizan con el audio
+generado, de forma aproximada dentro de cada frase.
+
 ### Locución y subtítulos
 Sin `word_timings`, los subtítulos se **estiman** por longitud de palabra y, si hay
 locución, las escenas se escalan a su duración. Para una sincronía exacta añade en cada

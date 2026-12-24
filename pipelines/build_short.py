@@ -40,6 +40,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--sync-drive", action="store_true", help="baja assets y sube el render")
     parser.add_argument("--plan-only", action="store_true", help="valida y planifica sin render")
     parser.add_argument("--stills", action="store_true", help="un PNG por escena, sin vídeo")
+    parser.add_argument("--tts", action="store_true", help="genera la locución en inglés (gratis)")
     parser.add_argument("--strict", action="store_true", help="falla si falta un asset")
     parser.add_argument("--max-seconds", type=float, help="recorta el render (pruebas)")
     return parser.parse_args(argv)
@@ -60,13 +61,23 @@ def build(args: argparse.Namespace) -> None:
     # Primero lo que venga de Drive; si no, lo que acompañe al guion.
     search = [workspace / "assets", args.script.resolve().parent]
     audio = None
-    if script.voiceover:
+    if args.tts:
+        try:
+            from packages.core.voice.synth import narrate
+
+            audio = workspace / "audio" / f"{script.slug}-tts.wav"
+            script = narrate(script, brand, audio)
+        except ImportError as error:
+            raise RuntimeError(f"--tts requiere requirements-tts.txt ({error})") from error
+        log.info("locución generada: %s", audio)
+    elif script.voiceover:
         audio = resolve_asset(script.voiceover, [workspace / "audio", args.script.resolve().parent])
         if audio is None:
             if args.strict:
                 raise FileNotFoundError(f"no se encuentra la locución {script.voiceover!r}")
             log.warning("locución no encontrada, se genera en silencio: %s", script.voiceover)
-    total = probe_duration(audio) if audio else None
+    # La locución generada ya trae tiempos por segmento; una grabada escala las escenas.
+    total = probe_duration(audio) if audio and not args.tts else None
 
     for warning in review_hook(script.hook, script.segments[0].narration):
         log.warning(warning)

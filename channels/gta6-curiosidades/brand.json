@@ -16,5 +16,7 @@
     "outline": "#2b1650"
   },
   "pace": { "min_seconds": 30, "max_seconds": 40, "words_per_second": 2.8, "segment_padding": 0.25 },
+  "tts_voice": "am_michael",
+  "tts_speed": 1.1,
   "illustration_style": "pastel coastal sunset aesthetic, palm trees, soft neon, original artwork"
 }

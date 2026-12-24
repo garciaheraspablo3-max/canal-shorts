@@ -16,5 +16,7 @@
     "outline": "#14213d"
   },
   "pace": { "min_seconds": 40, "max_seconds": 55, "words_per_second": 2.5, "segment_padding": 0.35 },
+  "tts_voice": "af_heart",
+  "tts_speed": 0.9,
   "illustration_style": "editorial science-explainer style, friendly and clear diagrams"
 }
